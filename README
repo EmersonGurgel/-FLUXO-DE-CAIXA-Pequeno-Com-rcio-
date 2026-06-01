@@ -49,3 +49,16 @@ Os dados são salvos automaticamente no arquivo **`fluxo_caixa.csv`**, na mesma 
 
 - O programa **não apaga dados** ao ser fechado — tudo é preservado
 - Para começar um histórico zerado, basta apagar o arquivo `fluxo_caixa.csv`
+
+---
+
+## 🚫 Não roda no GitHub Codespaces
+
+Este programa usa interface gráfica (janela), por isso **precisa ser executado no seu próprio computador**.
+
+O GitHub Codespaces é um servidor sem tela — não suporta janelas gráficas.
+
+**Como usar corretamente:**
+1. Baixe o arquivo `fluxo_de_caixa.py` para o seu PC
+2. Tenha o Python 3 instalado
+3. Rode com `python fluxo_de_caixa.py` no terminal do seu computador
