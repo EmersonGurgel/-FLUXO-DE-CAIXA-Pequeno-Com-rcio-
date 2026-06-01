@@ -1,0 +1,51 @@
+# 📦 Fluxo de Caixa — Pequeno Comércio
+
+Software simples para controle de entradas e saídas do dia a dia.
+
+---
+
+## ✅ Requisitos
+
+- Python 3 instalado → [python.org/downloads](https://www.python.org/downloads/)
+- Nenhuma biblioteca extra necessária (usa só o que já vem com o Python)
+
+---
+
+## ▶️ Como rodar
+
+1. Coloque o arquivo `fluxo_de_caixa.py` em qualquer pasta do seu computador
+2. Abra o terminal (ou o VS Code) nessa pasta
+3. Execute:
+
+```
+python fluxo_de_caixa.py
+```
+
+---
+
+## 🖥️ Como usar
+
+| Ação | O que fazer |
+|---|---|
+| Registrar uma **venda** | Preencha Descrição + Valor → clique em **Registrar Entrada** |
+| Registrar uma **despesa** | Preencha Descrição + Valor → clique em **Registrar Saída** |
+| Ver o saldo | Ele atualiza sozinho no topo da tela |
+| Ver o histórico | A tabela na parte de baixo mostra todos os registros |
+
+**Dica:** use vírgula ou ponto para centavos. Ex: `25,50` ou `25.50`
+
+---
+
+## 💾 Onde ficam os dados?
+
+Os dados são salvos automaticamente no arquivo **`fluxo_caixa.csv`**, na mesma pasta do script.
+
+- Você pode abrir esse arquivo no Excel para consultar o histórico completo
+- **Não apague esse arquivo** — é onde ficam todos os seus registros
+
+---
+
+## ⚠️ Observações
+
+- O programa **não apaga dados** ao ser fechado — tudo é preservado
+- Para começar um histórico zerado, basta apagar o arquivo `fluxo_caixa.csv`
